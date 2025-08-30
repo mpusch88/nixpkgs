@@ -124,7 +124,7 @@
     "typescript": "^5.3.3",
     "typescript-language-server": "^4.3.1",
     "webpack-bundle-analyzer": "^4.9.0",
-    "webpack-dev-server": "4.15.1"
+    "webpack-dev-server": "5.2.1"
   },
   "lint-staged": {
     "*.{css, scss}": [
