@@ -20,7 +20,7 @@
   "dependencies": {
     "@aws-sdk/client-s3": "^3.485.0",
     "adm-zip": "^0.5.2",
-    "axios": "^0.19.2",
+    "axios": "^1.11.0",
     "buffer": "^6.0.3",
     "copy-text-to-clipboard": "^2.2.0",
     "dompurify": "^3.0.1",
@@ -55,7 +55,7 @@
     "classnames": "^2.2.6",
     "concurrently": "^5.0.1",
     "cross-env": "^6.0.3",
-    "electron": "14.1.1",
+    "electron": "28.3.2",
     "electron-builder": "^23.6.0",
     "hard-source-webpack-plugin": "^0.13.1",
     "html-react-parser": "^0.13.0",
