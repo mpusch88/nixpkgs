@@ -20,7 +20,7 @@
   "dependencies": {
     "@aws-sdk/client-s3": "^3.485.0",
     "adm-zip": "^0.5.2",
-    "axios": "^0.19.2",
+    "axios": "^1.13.5",
     "buffer": "^6.0.3",
     "copy-text-to-clipboard": "^2.2.0",
     "dompurify": "^3.0.1",
